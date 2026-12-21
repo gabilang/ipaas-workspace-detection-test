@@ -1,0 +1,4 @@
+[package]
+org = "test"
+name = "svc"
+version = "0.1.0"

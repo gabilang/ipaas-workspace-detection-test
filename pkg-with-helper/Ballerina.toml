@@ -1,0 +1,4 @@
+[package]
+org = "test"
+name = "pkg_with_helper"
+version = "0.1.0"
